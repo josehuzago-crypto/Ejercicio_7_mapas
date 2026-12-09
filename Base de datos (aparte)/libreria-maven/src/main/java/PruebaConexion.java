@@ -5,7 +5,7 @@ public class PruebaConexion {
     public static void main(String[] args) {
         String url = "jdbc:mysql://localhost:3306/libreria";
         String usuario = "root";
-        String contrasena = "TU_CONTRASENA";
+        String contrasena = "TU_CONTRASEÑA";
         try {
             Connection conexion = DriverManager.getConnection(url, usuario, contrasena);
             System.out.println("Conexión exitosa a libreria");
