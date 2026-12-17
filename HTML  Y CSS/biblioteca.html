@@ -5,42 +5,62 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mi Biblioteca</title>
 
-    <style>
-        body{
-           background-color: #f7f3ec;
-           font-family: Arial, sans-serif;
-           color: #222222;
-           margin: 40px;
-        }
-
-        h1{
-            color:#0f3d4a;
-        }
-
-        h2{
-            color:#c25e1e;
-        }
-
-        p{
-            line-height: 1.6;
-        }
-
-        li{
-            background-color: #ffffff;
-            padding: 8px;
-            margin-bottom: 6px;
-        }
-
-        a { color: #0f3d4a; } 
-        
-        a:hover { text-decoration: none; }
-    </style>
+    <link rel="stylesheet" href="estilos.css">
 
 </head>
 <body>
     <h1>Mi biblioteca </h1>
     <p>Estos son los libros que registre en mi base de datos <b>libreria</b>, en MySQL</p>
     <h2>Libros registrados</h2>
+
+    <table id="libreria">
+        <thead>
+            <tr>
+                <th>Título</th>
+                <th>Autor</th>
+                <th>Editorial</th>
+                <th>Existencias</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>El Llano en llamas</td>
+                <td>Juan Rulfo</td>
+                <td>Porrúa</td>
+                <td>5</td>
+            </tr>
+
+            <tr>
+                <td>Pedro Páramo</td>
+                <td>Juan Rulfo</td>
+                <td>Porrúa</td>
+                <td>4</td>
+            </tr>
+
+            <tr>
+                <td>Cien años de soledad</td>
+                <td>Gabriel García Marquez</td>
+                <td>Planeta</td>
+                <td>3</td>
+            </tr>
+
+            <tr>
+                <td>La sombra del viento</td>
+                <td>Carlos Ruiz Zafón</td>
+                <td>Planeta</td>
+                <td>6</td>
+            </tr>
+
+            <tr>
+                <td>Aura</td>
+                <td>Carlos Fuentes</td>
+                <td>Fondo de Cultura Económica</td>
+                <td>3</td>
+            </tr>
+        </tbody>
+
+    </table>
     <ul>
         <li><b>El Llano en llamas</b> - Juan Rulfo - Porrúa - 5 existencias</li>
         <li><b>Pedro Páramo</b> - Juan Rulfo - Porrúa - 4 existencias</li>

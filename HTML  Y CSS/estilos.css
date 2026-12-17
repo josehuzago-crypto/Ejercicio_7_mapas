@@ -1,0 +1,28 @@
+body{
+    background-color: #f7f3ec;
+    font-family: Arial, sans-serif;
+    color: #222222;
+    margin: 40px;
+}
+
+h1{
+    color:#0f3d4a;
+}
+
+h2{
+    color:#c25e1e;
+}
+
+p{
+    line-height: 1.6;
+}
+
+li{
+    background-color: #ffffff;
+    padding: 8px;
+    margin-bottom: 6px;
+}
+
+a { color: #0f3d4a; }
+
+a:hover { text-decoration: none; }
