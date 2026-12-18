@@ -45,3 +45,12 @@ tbody tr:nth-child(odd){
 #libreria tr:nth-child(even){
     background: #eae4c3;
 }
+
+#libreria thead{
+    background: #0f3d4a;
+    color: white;
+}
+
+#libreria th{
+    padding: 8px;
+}
