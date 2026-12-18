@@ -7,6 +7,7 @@ body{
 
 h1{
     color:#0f3d4a;
+    font-family: Arial, sans-serif;
 }
 
 h2{
@@ -17,12 +18,30 @@ p{
     line-height: 1.6;
 }
 
-li{
-    background-color: #ffffff;
-    padding: 8px;
-    margin-bottom: 6px;
-}
-
 a { color: #0f3d4a; }
 
 a:hover { text-decoration: none; }
+
+#libreria{
+ border-collapse: collapse;
+}
+
+#libreria th{
+    border: 1px solid #c25e1e;
+
+}
+
+#libreria td{
+    border: 1px solid #c25e1e;
+    padding: 8px;
+    text-align: center;
+
+}
+
+tbody tr:nth-child(odd){
+    background: #ffffff;
+}
+
+#libreria tr:nth-child(even){
+    background: #eae4c3;
+}
