@@ -3,6 +3,8 @@ body{
     font-family: Arial, sans-serif;
     color: #222222;
     margin: 40px;
+    text-align: center;
+    align-content: center;
 }
 
 h1{
@@ -24,11 +26,13 @@ a:hover { text-decoration: none; }
 
 #libreria{
  border-collapse: collapse;
+    width: 50%;
+    margin: 0 auto;
+
 }
 
 #libreria th{
     border: 1px solid #c25e1e;
-
 }
 
 #libreria td{
@@ -53,4 +57,22 @@ tbody tr:nth-child(odd){
 
 #libreria th{
     padding: 8px;
+}
+
+#formularioLibro{
+    background: white;
+    border: #c25e1e solid thick;
+    border-radius: 10px;
+}
+
+#botonEnviar{
+    margin-bottom: 10px;
+    background: #0f3d4a;
+    color: white;
+    margin-top: 10px;
+}
+
+.tag{
+    text-align: right;
+    margin-right: 10px;
 }

@@ -64,5 +64,30 @@
 
 
     <p>Datos tomados de mis proyectos de bases de datos. Puedes ver el código en <a href="https://github.com/josehuzago-crypto/Ejercicio_7_mapas">Github</a></p>
+
+    <div id="formularioLibro">
+        <h2>Agregar Libro</h2>
+        <form>
+            <label class="tag">Titulo</label>
+            <input  name="Título" id="nombreLibro" type="text" placeholder="Ingrese titulo">
+            <br>
+            <label class="tag">Autor</label>
+            <input name="Autor" type="text" placeholder="Ingrese autor">
+            <br>
+            <label class="tag">Editorial</label>
+            <select name="Editorial">
+                <option value="">Seleccione editorial</option>
+                <option value="porrua">Porrúa</option>
+                <option value="planeta">Planeta</option>
+                <option value="fondeCultura"> Fondo de Cultura Económica</option>
+            </select>
+            <br>
+            <label class="tag">Existencias</label>
+            <input name="Existencias" type="number" min="0">
+            <br>
+            <button id="botonEnviar">Guardar Libro</button>
+        </form>
+    </div>
+
 </body>
 </html>
