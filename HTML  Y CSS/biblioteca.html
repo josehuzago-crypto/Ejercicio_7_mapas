@@ -69,21 +69,21 @@
         <h2>Agregar Libro</h2>
         <form>
             <label class="tag">Titulo</label>
-            <input  name="Título" id="nombreLibro" type="text" placeholder="Ingrese titulo">
+            <input  name="titulo" id="nombreLibro" type="text" placeholder="Ingrese titulo">
             <br>
             <label class="tag">Autor</label>
-            <input name="Autor" type="text" placeholder="Ingrese autor">
+            <input name="autor" type="text" placeholder="Ingrese autor">
             <br>
             <label class="tag">Editorial</label>
-            <select name="Editorial">
+            <select name="editorial">
                 <option value="">Seleccione editorial</option>
-                <option value="porrua">Porrúa</option>
-                <option value="planeta">Planeta</option>
-                <option value="fondeCultura"> Fondo de Cultura Económica</option>
+                <option value="1">Porrúa</option> <!-- Porrua_id = 1 -->
+                <option value="2">Planeta</option> <!-- Planeta_id = 2 -->
+                <option value="3"> Fondo de Cultura Económica</option> <!-- Fondo de cultura economica_id = 3 -->
             </select>
             <br>
             <label class="tag">Existencias</label>
-            <input name="Existencias" type="number" min="0">
+            <input name="existencias" type="number" min="0">
             <br>
             <button id="botonEnviar">Guardar Libro</button>
         </form>
